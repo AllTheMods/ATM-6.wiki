@@ -17,7 +17,7 @@
     All the mods teleporter from the nether
 
 ### How do I get to the mining dimension?
-   All the mods teleporter from the overworld.
+    All the mods teleporter from the overworld.
 
 ### How do I teleport?
     Have both hands empty and shift click.
