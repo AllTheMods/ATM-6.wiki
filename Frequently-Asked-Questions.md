@@ -1,0 +1,44 @@
+Is there a list of mods?
+    https://www.curseforge.com/minecraft/modpacks/all-the-mods-6/relations/dependencies
+
+Where do I find Allthemodium? 
+    Deep Ocean biomes, trading with piglins, and in the mining dimension.
+
+Where do I find Vibranium? 
+    Warped Forest biome in the nether
+
+Where do I find Unobtainium?
+    The end islands, specifically the Highland Biomes.
+
+Where are the dragons and/or other Ice and Fire mobs?
+    The Other. (currently not spawning anywhere until pack release newer than 1.33)
+
+How do I get to the other?
+    All the mods teleporter from the nether
+
+How do I get to the mining dimension?
+   All the mods teleporter from the overworld.
+
+How do I teleport?
+   Have both hands empty and shift click.
+
+What's the recommended world type?
+   Default. Others have proven problematic.
+
+I crash with error 0!
+   Fix your shit. Usernames with spaces, incorrect java installed or set in the path/launcher you're using, frequently cause this. Get a good launcher that lets you install forge easily (like MultiMC), and make sure that's installed properly. Read the logs, and pastebin them for help if you're still broken.
+
+How do I change my /home or /warp?
+    Edit \world\serverconfig\FTBEssentials-server.toml while the server is OFFLINE, save it, then start the server.
+
+How do I increase the number of chunks I can forceload?
+    Edit \world\serverconfig\ftbchunks-server.toml while the server is OFFLINE, update max_force_loaded_chunks to the value you want, save it, then start the server.
+
+My builder says chunk not available, how do I fix?
+   Edit \world\serverconffig\rftoolsbuilder-server.toml while the server is OFFLINE, update quarryChunkloads from false, to true, save it, then start the server.
+
+I can't type in the console after my server boots.
+   This occurs on first boot, you can close it and re-launch for normal console access.
+
+My server is crashing on first boot.
+   That's minecraft server life, please try rebooting again before panicking, then use pastebin or github to provide logs to the team for help diagnosing.
