@@ -26,7 +26,7 @@ What's the recommended world type?
    Default. Others have proven problematic.
 
 I crash with error 0!
-   Fix your shit. Usernames with spaces, incorrect java installed or set in the path/launcher you're using, frequently cause this. Get a good launcher that lets you install forge easily (like MultiMC), and make sure that's installed properly. Read the logs, and pastebin them for help if you're still broken.
+   This is a local environment issue. Usernames with spaces and/or incorrect java installed or set in the path/launcher you're using, frequently cause this. Get a good launcher that lets you install forge easily (like MultiMC), and make sure that's installed properly. Read the logs, and pastebin them for help if you're still broken.
 
 How do I change my /home or /warp?
     Edit \world\serverconfig\FTBEssentials-server.toml while the server is OFFLINE, save it, then start the server.
