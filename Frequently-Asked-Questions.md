@@ -28,7 +28,7 @@
 ### I crash with error 0!
     This is a local environment issue. Usernames with spaces and/or incorrect java installed or set in the path/launcher you're using, frequently cause this. Get a good launcher that lets you install forge easily (like MultiMC), and make sure that's installed properly. Read the logs, and pastebin them for help if you're still broken.
 
-### How do I change my /home or /warp?
+### How do I change /home or /warp or /tpa?
     Edit \world\serverconfig\FTBEssentials-server.toml while the server is OFFLINE, save it, then start the server.
 
 ### How do I increase the number of chunks I can forceload?
