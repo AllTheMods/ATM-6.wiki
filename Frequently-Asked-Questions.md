@@ -11,7 +11,11 @@
     The end islands, specifically the Highland Biomes.
 
 ### Where are the dragons and/or other Ice and Fire mobs?
-    The Other. (currently not spawning anywhere until pack release newer than 1.33)
+    The Other. 
+    For dragons:
+      Fire Dragon : 'The Other: Basalt Deltas'
+      Ice Dragon: 'The Other:Mountains, The Other: Mountain Edges'
+      Lightning Dragon :'The Other: Desert' and 'The Other: Desert Hills'
 
 ### How do I get to the other?
     All the mods teleporter from the nether
