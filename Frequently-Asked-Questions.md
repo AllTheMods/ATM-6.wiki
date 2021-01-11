@@ -5,7 +5,7 @@
     Deep Ocean biomes, trading with piglins, and in the mining dimension._
 
 ### Where do I find Vibranium? 
-    Warped Forest biome in the nether
+    Warped Forest and Crimson Forest biomes in the nether, Y-level 82-118. 
 
 ### Where do I find Unobtainium?
     The end islands, specifically the Highland Biomes.
