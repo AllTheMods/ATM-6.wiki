@@ -29,6 +29,14 @@
 ### What's the recommended world type?
     Default. Others have proven problematic.
 
+### I can't find ender hopper/vacuum hopper/other item collector in JEI?
+    Item collection options in the pack include, but are not limited to:
+    * Cyclic - Item Collector
+    * Botania - Hopperhock
+    * Modular Routers - Vacuum Upgrade
+    * Pedestals - Magnet Upgrade
+
+
 ### I crash with error 0!
     This is a local environment issue. Usernames with spaces and/or incorrect java installed or set in the path/launcher you're using, frequently cause this. Get a good launcher that lets you install forge easily (like MultiMC), and make sure that's installed properly. Read the logs, and pastebin them for help if you're still broken.
 
