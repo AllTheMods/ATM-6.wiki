@@ -43,6 +43,9 @@
 ### How do I change /home or /warp or /tpa?
     Edit \world\serverconfig\FTBEssentials-server.toml while the server is OFFLINE, save it, then start the server.
 
+### How do I change the backups configuration?
+    Edit \config\ftbbackups-common.toml while the server is OFFLINE, save it, then start the server.
+
 ### How do I increase the number of chunks I can forceload?
     Edit \world\serverconfig\ftbchunks-server.toml while the server is OFFLINE, update max_force_loaded_chunks to the value you want, save it, then start the server.
 
