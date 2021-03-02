@@ -1,3 +1,47 @@
+All The Mods 6 - 1.5.3
+
+
+Hotfix
+
+• Upgraded Phosphophyllite
+
+• Downgraded Bigger Reactors 
+
+• Added Missing RSInfinityBooster 
+
+• Updated Repurposed Structures
+
+• Updated dynview-common.toml [#1148](https://github.com/AllTheMods/ATM-6/pull/1148)
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+Resetting of The Other and the Mining Dimension is strongly recommended, but not necessary unless prior corruption from forge glitches exists. These folders are located in world\dimensions.
+
+• Mystical Agriculture Balance [#1115](https://github.com/AllTheMods/ATM-6/pull/1115)
+
+• Added Alex's Mobs
+
+• Added Centrifuge Tiers [#1088](https://github.com/AllTheMods/ATM-6/pull/1088),[#1117](https://github.com/AllTheMods/ATM-6/pull/1117),[#1133](https://github.com/AllTheMods/ATM-6/pull/1133)
+
+• Added The Lost Cities
+
+• Added Advanced Peripherals
+
+• Removed Emojiful [#1099](https://github.com/AllTheMods/ATM-6/pull/1099)
+
+• Reworked The Other, I&F and Allthemodium Alloys. [#1139](https://github.com/AllTheMods/ATM-6/pull/1139)
+
+• Updated All the Mods
+
+• Forge Version is 36.0.43
+
+
+loading into new or existing worlds takes a minute or three so be patient (This should be fixed in a future forge update)
+
+ALWAYS REMEMBER TO BACKUP BEFORE UPDATING
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------------------------------
 All The Mods 6 - 1.5.2
 !!!!! PLEASE READ !!!!!
 Before updating existing worlds from 1.3.9b or earlier:
