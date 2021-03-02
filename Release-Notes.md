@@ -35,6 +35,9 @@ Resetting of The Other and the Mining Dimension is strongly recommended, but not
 
 • Forge Version is 36.0.43
 
+More changes may be found here
+
+https://github.com/AllTheMods/ATM-6/commits/master
 
 loading into new or existing worlds takes a minute or three so be patient (This should be fixed in a future forge update)
 
