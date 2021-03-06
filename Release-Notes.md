@@ -1,4 +1,4 @@
-All The Mods 6 - 1.5.3
+All The Mods 6 - 1.5.3b
 
 
 Hotfix
