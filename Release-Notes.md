@@ -1,3 +1,40 @@
+All The Mods 6 - 1.5.4
+
+• Added Pipez
+
+• Added Login Protection
+
+• Added Macaw's Fences and Walls
+
+• Added JEI Professions
+
+• Added RFTools Dimensions
+
+• Added Shrink
+
+• Added No Villager Death Messages
+
+• Added back Aquamarine seeds and added aquamarine bee [#1190](https://github.com/AllTheMods/ATM-6/pull/1190)
+
+• Added Cobbee, Icey Bee. and updated Sandy bee. Rocky bee renamed to Stoned Bee [#1195](https://github.com/AllTheMods/ATM-6/pull/1195)
+
+• Increased Dragon spawns a lot more [#1189](https://github.com/AllTheMods/ATM-6/pull/1189)
+
+• Updated All the Mods
+
+• Forge Version is 36.0.46
+
+More changes may be found here
+
+https://github.com/AllTheMods/ATM-6/commits/master
+
+loading into new or existing worlds takes a minute or three so be patient (This should be fixed in a future forge update)
+
+ALWAYS REMEMBER TO BACKUP BEFORE UPDATING
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
 All The Mods 6 - 1.5.3b
 
 
