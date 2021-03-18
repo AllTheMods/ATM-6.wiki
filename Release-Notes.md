@@ -1,3 +1,26 @@
+All The Mods 6 - 1.5.5
+
+New Recommended Forge Update!
+
+• Removed Alex's Mobs (too many crashes in our tests)
+
+• Updated All the Mods
+
+• Forge Version is 36.1.0
+
+• Expect a few new mods in the next update!
+
+More changes may be found here
+
+https://github.com/AllTheMods/ATM-6/commits/master
+
+loading into new or existing worlds takes a minute or three so be patient (This should be fixed in a future forge update)
+
+ALWAYS REMEMBER TO BACKUP BEFORE UPDATING
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
 All The Mods 6 - 1.5.4
 
 • Added Pipez
