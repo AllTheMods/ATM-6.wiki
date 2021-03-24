@@ -1,3 +1,39 @@
+All The Mods 6 - 1.5.6
+
+• Added More Bees [1268](https://github.com/AllTheMods/ATM-6/pull/1268)
+
+• Downgraded AE2 to fix chunk saving issues
+
+• Added FramedBlocks
+
+• Added Builders Crafts & Additions
+
+• Added Mrcrayfish Furniture
+
+• Added Cable Tiers
+
+• Added Mob Grinding Utils
+
+• Added Tiny Redstone
+
+• Added Advanced Chimneys
+
+• Updated All the Mods
+
+• Forge Version is 36.1.2
+
+More changes may be found here
+
+https://github.com/AllTheMods/ATM-6/commits/master
+
+loading into new or existing worlds takes a minute or three so be patient (This should be fixed in a future forge update)
+
+ALWAYS REMEMBER TO BACKUP BEFORE UPDATING
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+
 All The Mods 6 - 1.5.5
 
 New Recommended Forge Update!
@@ -8,7 +44,6 @@ New Recommended Forge Update!
 
 • Forge Version is 36.1.0
 
-• Expect a few new mods in the next update!
 
 More changes may be found here
 
