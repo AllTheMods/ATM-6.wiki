@@ -1,3 +1,25 @@
+All The Mods 6 - 1.5.7
+
+• Added Creative Apiary [#1292](https://github.com/AllTheMods/ATM-6/pull/1292)
+
+• Removed Camera Mods due to things
+
+• Updated All the Mods
+
+• Forge Version is 36.1.2
+
+More changes may be found here
+
+https://github.com/AllTheMods/ATM-6/commits/master
+
+loading into new or existing worlds takes a minute or three so be patient (This should be fixed in a future forge update)
+
+ALWAYS REMEMBER TO BACKUP BEFORE UPDATING
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+
 All The Mods 6 - 1.5.6
 
 • Added More Bees [1268](https://github.com/AllTheMods/ATM-6/pull/1268)
