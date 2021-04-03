@@ -1,5 +1,30 @@
 All The Mods 6 - 1.5.7
 
+• Added Several Creative Recipes [#1316](https://github.com/AllTheMods/ATM-6/pull/1316) [#1320](https://github.com/AllTheMods/ATM-6/pull/1320)
+
+• Added Tinkers Construct (alpha)
+
+• Added TC Integration for ATM ores
+
+• Updated All the Mods
+
+• Forge Version is 36.1.2
+
+More changes may be found here
+
+https://github.com/AllTheMods/ATM-6/commits/master
+
+loading into new or existing worlds takes a minute or three so be patient (This should be fixed in a future forge update)
+
+ALWAYS REMEMBER TO BACKUP BEFORE UPDATING
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+All The Mods 6 - 1.5.7
+
 • Added Creative Apiary [#1292](https://github.com/AllTheMods/ATM-6/pull/1292)
 
 • Removed Camera Mods due to things
