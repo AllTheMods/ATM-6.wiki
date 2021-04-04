@@ -1,4 +1,27 @@
-All The Mods 6 - 1.5.7
+All The Mods 6 - 1.5.8b
+
+Hot Fix
+
+
+• Updated All the Mods to fix a few exploits in the last update
+
+• Updated server files to use Java 11 (Java 8 should still work but might be time to update)
+
+• Forge Version is 36.1.2
+
+More changes may be found here
+
+https://github.com/AllTheMods/ATM-6/commits/master
+
+loading into new or existing worlds takes a minute or three so be patient (This should be fixed in a future forge update)
+
+ALWAYS REMEMBER TO BACKUP BEFORE UPDATING
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+All The Mods 6 - 1.5.8
 
 • Added Several Creative Recipes [#1316](https://github.com/AllTheMods/ATM-6/pull/1316) [#1320](https://github.com/AllTheMods/ATM-6/pull/1320)
 
