@@ -1,3 +1,31 @@
+All The Mods 6 - 1.5.9
+
+• Added The Twilight Forest (Beta)
+
+• Added Spark (Performance Profiling)
+
+• Added Caelus API
+
+• Updated All the Mods
+
+• Try running your server on Java 11
+
+• Forge Version is 36.1.2
+
+More changes may be found here
+
+https://github.com/AllTheMods/ATM-6/commits/master
+
+loading into new or existing worlds takes a minute or three so be patient (This should be fixed in a future forge update)
+
+ALWAYS REMEMBER TO BACKUP BEFORE UPDATING
+
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+
 All The Mods 6 - 1.5.8b
 
 Hot Fix
