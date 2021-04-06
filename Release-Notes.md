@@ -1,3 +1,16 @@
+All The Mods 6 - 1.5.9b
+
+Hotfix 
+
+• Removed Mineshafts from Twilight Forest [#1358](https://github.com/AllTheMods/ATM-6/pull/1358)
+
+• Updated Ars Nouveau to fix the mining dim
+
+• Updated Repurposed Structures
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+
 All The Mods 6 - 1.5.9
 
 • Added The Twilight Forest (Beta)
