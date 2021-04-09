@@ -1,0 +1,29 @@
+# Installing A Server
+
+### This is not meant to be a comprehensive guide, just a general overview of the process.
+
+This guide is targeted for Windows 10, if you are on a different OS you may need to adapt some parts of the process.
+
+In general we do not provide server installation support for technical questions,<br>
+but if you have specific questions about our pack installer, or comments about this guide,<br>
+feel free to ask them in the ATM Discord.
+
+## Prerequisites
+1. Install Java 11 x64 (HotSpot) from [AdoptOpenJDK](https://adoptopenjdk.net/)
+    - This is the recommended version, but anything between JDK 8-14 should work.
+    - This is the recommended vendor, other options include Azul Zulu OpenJDK or Oracle JDK.
+1. Ensure any third-party antivirus programs are disabled or uninstalled.
+    - Avast, AVG, and Bitdefender are known to interfere with the process - others are also likely to cause problems.
+
+## Installation
+
+1. Go to the CurseForge page for the pack version you want to install, and download the SIMPLE-SERVER-FILES-<version>.
+1. Unzip these to an empty folder.
+    - Make sure you do not have this in OneDrive or another synced folder, as those can lock up the installer.
+1. Run `startserver.bat` and wait for it to complete. When the installation is complete, you should see a prompt to accept the EULA.
+1. Once you accept the EULA, the server will start running. Startup will typically take 3-5 minutes.
+1. When the server has started fully (text in the command line should stop moving for ~30 seconds), close the window.
+    - This works around a known issue where you cannot type in the console the first time you start the server.
+1. Make any changes needed to server.properties or configs, and run `startserver.bat` again to start the server.
+    - Many guides tell you to edit `server-ip` or `server-port`. In most cases you **DO NOT** need to edit these,<br>
+      and this can prevent your server from starting. Make sure you know what these do, before you edit them.
