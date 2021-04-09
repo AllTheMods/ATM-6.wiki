@@ -17,7 +17,7 @@ feel free to ask them in the ATM Discord.
 
 ## Installation
 
-1. Go to the CurseForge page for the pack version you want to install, and download the SIMPLE-SERVER-FILES-<version>.
+1. Go to the CurseForge page for the pack version you want to install, and download the SIMPLE-SERVER-FILES.
 1. Unzip these to an empty folder.
     - Make sure you do not have this in OneDrive or another synced folder, as those can lock up the installer.
 1. Run `startserver.bat` and wait for it to complete. When the installation is complete, you should see a prompt to accept the EULA.
