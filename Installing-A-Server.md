@@ -9,7 +9,7 @@ but if you have specific questions about our pack installer, or comments about t
 feel free to ask them in the ATM Discord.
 
 ## Prerequisites
-1. Install Java 11 x64 (HotSpot) from [AdoptOpenJDK](https://adoptopenjdk.net/)
+1. Install Java 11 x64 (HotSpot) from [AdoptOpenJDK](https://adoptopenjdk.net/) and uninstall any other versions of Java (JRE/JDK)
     - This is the recommended version, but anything between JDK 8-14 should work.
     - This is the recommended vendor, other options include Azul Zulu OpenJDK or Oracle JDK.
 1. Ensure any third-party antivirus programs are disabled or uninstalled.
