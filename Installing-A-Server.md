@@ -27,6 +27,7 @@ feel free to ask them in the ATM Discord.
 1. Make any changes needed to server.properties or configs, and run `startserver.bat` again to start the server.
     - Many guides tell you to edit `server-ip` or `server-port`. In most cases you **DO NOT** need to edit these,<br>
       and this can prevent your server from starting. Make sure you know what these do, before you edit them.
+    - If you want to import a single player world, you can do this now before starting the server.
 
 ## Other Stuff
 
