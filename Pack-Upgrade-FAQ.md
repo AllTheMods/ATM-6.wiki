@@ -35,5 +35,11 @@ We recommend you keep separate documentation of all changes you make to configs,
     - `libraries`
     - `mods`
 1. From the new server folder, upload the Forge jar and that list of folders to your old server.
-1. If your old server contains `server-setup-config.yaml`, you should also upload that file and `serverstarter.bat`, `serverstarter.sh` from the new server folder.
-    - Most providers launch the server with the Forge jar. This is only needed for providers that use the `serverstarter` script.
+1. If your old server contains `server-setup-config.yaml`, you should also:
+    1. delete the following files from the old server:
+        - `server-setup-config.yaml`
+        - `serverstarter.lock`
+        - `startserver.bat`
+        - `startserver.sh`
+    1. Upload those same files from the new server folder.
+  - Most providers launch the server with the Forge jar. This is only needed for providers that use the `serverstarter` script.
