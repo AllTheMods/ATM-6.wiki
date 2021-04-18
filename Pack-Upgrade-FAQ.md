@@ -1,6 +1,6 @@
 # Pack Upgrade FAQ
 
-## How do I transfer maps/settings/servers when I upgrade the pack?
+## Client: How do I transfer maps/settings/servers when I upgrade the pack?
 
 Copy the relevant files from your old instance to the new one.
 - `saves` - stores your worlds.
@@ -8,7 +8,7 @@ Copy the relevant files from your old instance to the new one.
 - `options.txt` - stores your graphical, keybind, and other settings.
 - `servers.dat` - for multiplayer, stores your saved servers.
 
-## How do I upgrade my server to a new pack version?
+## Server: How do I upgrade my server to a new pack version?
 
 The initial steps are the same for all hosts.
 1. BACKUP.
