@@ -1,3 +1,89 @@
+All The Mods 6 - 1.5.6c
+Hotfix
+
+Updated Pedestals (Makes them breakable again)
+
+Removed Crash Utilities (Fixes Relogging Issues)
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+All The Mods 6 - 1.5.6b
+
+Hotfix
+
+Updated Create
+
+Downgraded Resourceful Bee (Fixes Bee breeding and Centrifuge Tiers from crashing)
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+All The Mods 6 - 1.5.6
+
+• ATM STAR recipes have been recently introduced and refined this update.
+
+• Dragon spawn rates increased.
+
+• Resourceful Bees recipes and centrifuge work again. (Weird cross mod issue resolved)
+
+• Iron Jetpack recipes have been fixed. (Weird cross mod issue resolved)
+
+• Broken Immersive Machines should now work. (Weird cross mod issue resolved)
+
+• Minecolonies compost can be made again. (Weird cross mod issue resolved)
+
+• Duplicate ores removed in configs.
+
+• Server files work on Java 8 and 11. (Java 15 Testing Soon)
+
+• Updated All the Mods
+
+• Forge Version is 36.1.2
+
+More changes may be found here
+
+https://github.com/AllTheMods/ATM-6/commits/master
+
+loading into new or existing worlds takes a minute or three so be patient (This should be fixed in a future forge update)
+
+ALWAYS REMEMBER TO BACKUP BEFORE UPDATING
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+All The Mods 6 - 1.5.10b
+
+Hotfix
+
+• Updated Centrifuge Tiers (Bug)
+
+• Updated Iron Furnaces (Performance)
+
+• Updated KubeJS Files
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+All The Mods 6 - 1.5.10
+
+• Added new updated to Tinkers Alpha and Twilight Beta
+
+• Updated All the Mods
+
+• Try running your server on Java 11
+
+• Forge Version is 36.1.2
+
+More changes may be found here
+
+https://github.com/AllTheMods/ATM-6/commits/master
+
+loading into new or existing worlds takes a minute or three so be patient (This should be fixed in a future forge update)
+
+ALWAYS REMEMBER TO BACKUP BEFORE UPDATING
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
 All The Mods 6 - 1.5.9b
 
 Hotfix 
@@ -9,7 +95,6 @@ Hotfix
 • Updated Repurposed Structures
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------
-
 
 All The Mods 6 - 1.5.9
 
@@ -33,16 +118,12 @@ loading into new or existing worlds takes a minute or three so be patient (This 
 
 ALWAYS REMEMBER TO BACKUP BEFORE UPDATING
 
-
-
 ---------------------------------------------------------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------------------------------------------------------
-
 
 All The Mods 6 - 1.5.8b
 
 Hot Fix
-
 
 • Updated All the Mods to fix a few exploits in the last update
 
@@ -58,9 +139,7 @@ loading into new or existing worlds takes a minute or three so be patient (This 
 
 ALWAYS REMEMBER TO BACKUP BEFORE UPDATING
 
-
 ---------------------------------------------------------------------------------------------------------------------------------------------------
-
 
 All The Mods 6 - 1.5.8
 
@@ -82,10 +161,8 @@ loading into new or existing worlds takes a minute or three so be patient (This 
 
 ALWAYS REMEMBER TO BACKUP BEFORE UPDATING
 
-
 ---------------------------------------------------------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------------------------------------------------------
-
 
 All The Mods 6 - 1.5.7
 
@@ -107,7 +184,6 @@ ALWAYS REMEMBER TO BACKUP BEFORE UPDATING
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------------------------------------------------------
-
 
 All The Mods 6 - 1.5.6
 
@@ -144,7 +220,6 @@ ALWAYS REMEMBER TO BACKUP BEFORE UPDATING
 ---------------------------------------------------------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------------------------------------------------------
 
-
 All The Mods 6 - 1.5.5
 
 New Recommended Forge Update!
@@ -154,7 +229,6 @@ New Recommended Forge Update!
 • Updated All the Mods
 
 • Forge Version is 36.1.0
-
 
 More changes may be found here
 
@@ -205,7 +279,6 @@ ALWAYS REMEMBER TO BACKUP BEFORE UPDATING
 ---------------------------------------------------------------------------------------------------------------------------------------------------
 
 All The Mods 6 - 1.5.3b
-
 
 Hotfix
 
@@ -279,8 +352,6 @@ Before updating existing worlds from 1.3.7 or earlier:
 
 • Forge Version is 36.0.21
 
- 
-
 More changes may be found here
 
 https://github.com/AllTheMods/ATM-6/commits/master
@@ -291,6 +362,7 @@ ALWAYS REMEMBER TO BACKUP BEFORE UPDATING
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------------------------------------------------------
+
 All The Mods 6 - 1.5.1
 !!!!! PLEASE READ !!!!!
 Before updating existing worlds from 1.3.9b or earlier:
@@ -323,6 +395,7 @@ ALWAYS REMEMBER TO BACKUP BEFORE UPDATING
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------------------------------------------------------
+
 All The Mods 6 - 1.5.0
 !!!!! PLEASE READ !!!!!
 Before updating existing worlds from 1.3.9b or earlier:
@@ -357,6 +430,7 @@ ALWAYS REMEMBER TO BACKUP BEFORE UPDATING
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------------------------------------------------------
+
 1.4.1 Release Notes
 All The Mods 6 - 1.4.1
 !!!!! PLEASE READ !!!!!
@@ -390,6 +464,7 @@ ALWAYS REMEMBER TO BACKUP BEFORE UPDATING
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------------------------------------------------------
+
 1.4.0 Release Notes
 All The Mods 6 - 1.4.0
 !!!!! PLEASE READ !!!!!
@@ -402,16 +477,27 @@ Before updating existing worlds from 1.3.7 or earlier:
     Add Chocolate Fix to your instance and load any chunks you want to preserve. See 1.4.0 Release Notes for more information.
 
 * Removed Configurable Despawn Timer
+
 * Added Glassential
+
 * Added Botany Trees
+
 * Added Akashic Tome
+
 * Added Morph-o-Tool
+
 * Added FlickerFix
+
 * Added Integrated NBT
+
 * Fixed: autosmelt+other enchants like scorching heat fixed
+
 * Recipe and tag fixes
+
 * 100% Single Player loading issue seems resolved but feedback needed
+
 * Updated All the Mods
+
 * Forge Version is 35.1.36
 
 More changes may be found here
