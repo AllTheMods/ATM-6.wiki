@@ -21,6 +21,7 @@ feel free to ask them in the ATM Discord.
 1. Unzip these to an empty folder.
     - Make sure you do not have this in OneDrive or another synced folder, as those can lock up the installer.
 1. Run `startserver.bat` and wait for it to complete. When the installation is complete, you should see a prompt to accept the EULA.
+    - Some guides will tell you to run this as admin. **DO NOT** do this. This is never necessary, and this can break the installation or worse.
 1. Once you accept the EULA, the server will start running. Startup will typically take 3-5 minutes.
 1. When the server has started fully (text in the command line should stop moving for ~30 seconds), close the window.
     - This works around a known issue where you cannot type in the console the first time you start the server.
