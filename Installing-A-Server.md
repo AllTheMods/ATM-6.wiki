@@ -23,7 +23,8 @@ feel free to ask them in the ATM Discord.
 1. Run `startserver.bat` and wait for it to complete. When the installation is complete, you should see a prompt to accept the EULA.
     - Some guides will tell you to run this as admin. **DO NOT** do this. This is never necessary, and this can break the installation or worse.
 1. Once you accept the EULA, the server will start running. Startup will typically take 3-5 minutes.
-1. When the server has started fully (should say something like `tombstone: All contributors have been loaded.`), close the window.
+1. When the server has started fully, close the window.
+    - You should see `[tombstone/]: The list of contributors has been loaded successfully` when the loading is complete.
     - This works around a known issue where you cannot type in the console the first time you start the server.
 1. Make any changes needed to server.properties or configs, and run `startserver.bat` again to start the server.
     - Many guides tell you to edit `server-ip` or `server-port`. In most cases you **DO NOT** need to edit these,<br>
