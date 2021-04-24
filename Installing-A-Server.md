@@ -38,3 +38,14 @@ feel free to ask them in the ATM Discord.
     1. Delete `world` from the server.
     1. Copy your save into the server directory, and rename it to `world`.
     1. Delete `world/icon.png` (single player worlds can sometimes generate icons that are too large for the server)
+- Uploading to a server host
+    - If your server host uses the `startserver` script, upload all files.
+    - If your server host uses a custom jar, upload all files **EXCEPT**:
+        - `startserver.bat`
+        - `startserver.sh`
+        - `server-setup-config.yaml`
+        - `serverstarter-*.jar`
+        - `modpack-download.zip`
+    - You may need to rename the `forge-1.16.5-*.jar` to whatever your hosting provider expects.
+
+
