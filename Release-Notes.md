@@ -1,3 +1,225 @@
+All The Mods 6 - 1.6.2
+
+• Patch Exploits (see github)
+
+• Updated All the Mods
+
+• Forge Version is 36.1.2
+
+More changes may be found here
+
+https://github.com/AllTheMods/ATM-6/commits/master
+
+loading into new or existing worlds takes a minute or three so be patient (This should be fixed in a future forge update)
+
+ALWAYS REMEMBER TO BACKUP BEFORE UPDATING
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+All The Mods 6 - 1.6.1
+
+• QOL Changes to bees (see github)
+
+• Removed RecipeBuffers (forge fixed the need for it)
+
+• Added Crash Utilities Back (relogging issue fixed)
+
+• Fixes several recipes that did not output the correct amount (see github)
+
+• AE2 is now in Beta
+
+• Updated All the Mods
+
+• Forge Version is 36.1.2
+
+More changes may be found here
+
+https://github.com/AllTheMods/ATM-6/commits/master
+
+loading into new or existing worlds takes a minute or three so be patient (This should be fixed in a future forge update)
+
+ALWAYS REMEMBER TO BACKUP BEFORE UPDATING
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------------------------------
+All The Mods 6 - 1.6.0c
+
+Hotfix
+
+• Updated Pedestals (Makes them breakable again)
+
+• Removed Crash Utilities (Fixes Relogging Issues)
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+All The Mods 6 - 1.6.0b
+
+Hotfix
+
+• Updated Create
+
+• Downgraded Resourceful Bee (Fixes Bee breeding and Centrifuge Tiers from crashing)
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+All The Mods 6 - 1.6.0
+
+• ATM STAR recipes have been recently introduced and refined this update.
+
+• Dragon spawn rates increased.
+
+• Resourceful Bees recipes and centrifuge work again. (Weird cross mod issue resolved)
+
+• Iron Jetpack recipes have been fixed. (Weird cross mod issue resolved)
+
+• Broken Immersive Machines should now work. (Weird cross mod issue resolved)
+
+• Minecolonies compost can be made again. (Weird cross mod issue resolved)
+
+• Duplicate ores removed in configs.
+
+• Server files work on Java 8 and 11. (Java 15 Testing Soon)
+
+• Updated All the Mods
+
+• Forge Version is 36.1.2
+
+More changes may be found here
+
+https://github.com/AllTheMods/ATM-6/commits/master
+
+loading into new or existing worlds takes a minute or three so be patient (This should be fixed in a future forge update)
+
+ALWAYS REMEMBER TO BACKUP BEFORE UPDATING
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+All The Mods 6 - 1.5.10b
+
+Hotfix
+
+• Updated Centrifuge Tiers (Bug)
+
+• Updated Iron Furnaces (Performance)
+
+• Updated KubeJS Files
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+All The Mods 6 - 1.5.10
+
+• Added new updated to Tinkers Alpha and Twilight Beta
+
+• Updated All the Mods
+
+• Try running your server on Java 11
+
+• Forge Version is 36.1.2
+
+More changes may be found here
+
+https://github.com/AllTheMods/ATM-6/commits/master
+
+loading into new or existing worlds takes a minute or three so be patient (This should be fixed in a future forge update)
+
+ALWAYS REMEMBER TO BACKUP BEFORE UPDATING
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+All The Mods 6 - 1.5.9b
+
+Hotfix
+
+• Removed Mineshafts from Twilight Forest
+
+• Updated Ars Nouveau to fix the mining dim
+
+• Updated Repurposed Structures
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+All The Mods 6 - 1.5.9
+
+• Added The Twilight Forest (Beta)
+
+• Added Spark (Performance Profiling)
+
+• Added Caelus API
+
+• Updated All the Mods
+
+• Try running your server on Java 11
+
+• Forge Version is 36.1.2
+
+More changes may be found here
+
+https://github.com/AllTheMods/ATM-6/commits/master
+
+loading into new or existing worlds takes a minute or three so be patient (This should be fixed in a future forge update)
+
+ALWAYS REMEMBER TO BACKUP BEFORE UPDATING
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+All The Mods 6 - 1.5.8b
+
+Hotfix
+
+• Updated All the Mods to fix a few exploits in the last update
+
+• Updated server files to use Java 11 (Java 8 should still work but might be time to update)
+
+• Forge Version is 36.1.2
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+All The Mods 6 - 1.5.8
+
+• Added Tinkers Construct (alpha)
+
+• Added TC Integration for ATM ores
+
+• Updated All the Mods
+
+• Forge Version is 36.1.2
+
+More changes may be found here
+
+https://github.com/AllTheMods/ATM-6/commits/master
+
+loading into new or existing worlds takes a minute or three so be patient (This should be fixed in a future forge update)
+
+ALWAYS REMEMBER TO BACKUP BEFORE UPDATING
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+All The Mods 6 - 1.5.7
+
+• Added Creative Apiary
+
+• Removed Camera Mods due to things
+
+• Updated All the Mods
+
+• Forge Version is 36.1.2
+
+More changes may be found here
+
+https://github.com/AllTheMods/ATM-6/commits/master
+
+loading into new or existing worlds takes a minute or three so be patient (This should be fixed in a future forge update)
+
+ALWAYS REMEMBER TO BACKUP BEFORE UPDATING
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
 All The Mods 6 - 1.5.6c
 
 Hotfix
