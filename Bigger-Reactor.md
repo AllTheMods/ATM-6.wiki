@@ -1,1 +1,0 @@
-[Moderators](https://biggerseries.net/wiki/Reactor_Moderators_(EBCR))
