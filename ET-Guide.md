@@ -1,3 +1,7 @@
+[Void Miner Program](https://miro.com/app/board/o9J_lHMOeLw=/) (Flash Memory) resources for ATM6 and ATM6S
+
+----------------------------------------------------------------------------------------------
+
 ET Upgrades
 
 * Frequency speeds up miners
@@ -22,4 +26,6 @@ Crystals required for each void miner
 * Nanorite: 378 Nanorite, 558 Aethium, 374 Ionite, 374 Pladium, 374 Kyronite, 190 Erodium, 96 Litherite
 * Xerothium: 410 Xerothium, 606 Nanorite, 606 Aethium, 406 Ionite, 406 Pladium, 406 Kyronite, 206 Erodium, 104 Litherite
 * If you find any errors, Ping me in Discord (Pdiddy973) and I'll update this
+
+----------------------------------------------------------------------------------------------
 
