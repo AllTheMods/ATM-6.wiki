@@ -1,5 +1,6 @@
 **RFTools Dimensions: [WIP]** https://miro.com/app/board/o9J_lI-S_4k=/<br>
 **Spark Profiler:** `/spark profiler --timeout 30`<br>
+**for lag spikes:** `/spark profiler --only-ticks-over 100 --timeout 30`<br>
 **Infinite Fluid Transfer:** https://miro.com/app/board/o9J_lJa1JSg=/<br>
 **Mekanism Radiation Removal:** `/mek radiation removeAll` and `/mek radiation heal`<br>
 **Mekanism Ore Processing:** https://miro.com/app/board/o9J_lOQR0a0=/<br>
