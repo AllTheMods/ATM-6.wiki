@@ -60,3 +60,9 @@
 
 ### My server is crashing with a "server hang detected" watchdog error.
     This is common on fresh worlds, or busy worlds when somebody does a significant action that takes the server longer than 60 seconds to process. Change max-tick-time in server.properties to 600000 (10 minutes) as a first step in getting past this. If crashes persist (they'll be a different error or take 10 minutes) then pastebin logs for help.
+
+### Perfect Enchanting Table Setup
+    (Max Eterna and Arcana, 0% Quanta) 11 Draconic Endhselves, 10 Heart-Forged Seashelves, 1 Melonshelf.
+
+### How do I get the Item User/Builder/Modular Router/Etc. to work?
+    If you think you have everything set up right and they are still not doing their job, you have likely not made them an ally yet. These mods utilize "fake players" to make their mechanics work.  To do this simply Press E and click the little map as seen in Figure 1, then click the picture of people in that same area, as shown in figure 2.  A screen will pop up with a list of people or fake  players on the server.  Simply click the fake player so they have a check mark by their name and they will now be able to operate in your claimed chunks.
