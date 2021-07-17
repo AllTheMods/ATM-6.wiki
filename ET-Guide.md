@@ -6,7 +6,7 @@ ET Upgrades
 * Piezo Modifier allows solars to gen in rain/thunderstorms from vibrations.
 * Electrostatic modifier allows Lightning rods to gen passively in rain and thunder. 
 * Radiant allows lightning rod to gen passively in sunny weather. 
-Other uses for them will be added in time. I have plans! - Valkyrie
+Other uses for them will be added in time. - Valkyrie
 
 ----------------------------------------------------------------------------------------------
 
