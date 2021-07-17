@@ -1,4 +1,5 @@
 :dagger: ATM6/Sky Silent Gear Guide: :dagger:
+- [SGear material spreadsheet](https://docs.google.com/spreadsheets/d/1CXiDr6wpaqoYj8WSSbb5R54LOnIETxXUOpf0JOSvo8Q/edit?usp=sharing)
 - [General SGear Info](https://docs.google.com/presentation/d/1g12uRqWyxuk-br5EsgTz3-RSfD2ym7VnS3jrXSESA2Q/edit?usp=sharing)
 - Early-Game Tools: coming soon
 - [Late Mid-Game Tools](https://docs.google.com/presentation/d/1uHk4XO1ZCiTMG46CgulAlhYiQ3NZ1_UcVLw7fVXdAZ4/edit?usp=sharing)
