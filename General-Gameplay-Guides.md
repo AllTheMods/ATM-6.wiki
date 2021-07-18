@@ -6,7 +6,7 @@
 **Mekanism Ore Processing:** https://miro.com/app/board/o9J_lOQR0a0=/<br>
 **Mekanism Reactor Plutonium/Polonium/Antimatter:** https://miro.com/app/board/o9J_lNFO81I=/<br>
 **Mekanism HDPE:** https://miro.com/app/board/o9J_lEvuNuc=/<br>
-**Astral Sorcery Rock Crystal Stats:** https://i.imgur.com/oT6hm6c.png<br>
+**Astral Sorcery Rock Crystal Stats:** [here](https://docs.google.com/spreadsheets/d/1Nh4FAoooVKtP-f8khY_1lmMn6_tL8szVVWnFe5eYwJU) for a better view<br>
 **Pipes, Cable and Storage Options:** https://docs.google.com/spreadsheets/d/1s4d4aLRVUUl5jyj_tVl3cfcJolDvlFRWOZaNSWFhr50/<br>
 **Resourceful Bees Breeding:** https://miro.com/app/board/o9J_lXWb-uM=/<br>
 **Bigger Reactors Coolants:** https://biggerseries.net/wiki/Reactor_Moderators_(EBCR)<br>
