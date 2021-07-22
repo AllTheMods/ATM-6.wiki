@@ -10,7 +10,7 @@
 **Pipes, Cable and Storage Options:** https://docs.google.com/spreadsheets/d/1s4d4aLRVUUl5jyj_tVl3cfcJolDvlFRWOZaNSWFhr50/<br>
 **Resourceful Bees Breeding:** https://miro.com/app/board/o9J_lXWb-uM=/<br>
 **Bigger Reactors Coolants:** https://biggerseries.net/wiki/Reactor_Moderators_(EBCR)<br>
-**Void Miner Program:** https://miro.com/app/board/o9J_lHMOeLw=/<br>
+**Void Miner Program:** https://miro.com/app/board/o9J_lHMOeLw=/ and [here](https://docs.google.com/document/d/18Ja5xK-P8gH8WlytGaAoMQpntZd2tjEa7tUrG0C4Ke0)<br>
 **Ice And Fire Dragon Locations:**
 ```
 Fire:      The Other: Basalt Deltas
