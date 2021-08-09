@@ -1,4 +1,5 @@
-**RFTools Dimensions: [WIP]** https://miro.com/app/board/o9J_lI-S_4k=/<br>
+**Auto-enchanting:** https://imgur.com/gallery/FSIsYE6
+**RFTools Dimensions:** https://miro.com/app/board/o9J_lI-S_4k=/<br>
 **Spark Profiler:** `/spark profiler --timeout 30`<br>
 **for lag spikes:** `/spark profiler --only-ticks-over 100 --timeout 30`<br>
 **Infinite Fluid Transfer:** https://miro.com/app/board/o9J_lJa1JSg=/<br>
