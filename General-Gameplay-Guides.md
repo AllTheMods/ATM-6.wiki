@@ -62,7 +62,7 @@ Craft the Iridescent Altar.
 
 ***
 
-**Bee Mutation:**
+**Bee Mutation:**<br>
 ![](https://i.imgur.com/8okFWNq.jpg)
 
 ***
