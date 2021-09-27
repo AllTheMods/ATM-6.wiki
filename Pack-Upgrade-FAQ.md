@@ -20,7 +20,7 @@ The initial steps are the same for all hosts.
 
 1. Follow the initial steps above.
 1. Go back to your old server folder, and copy `world` to the new server folder.
-1. If you have customized any configs, you can copy them also. 
+1. If you have customized any configs or `server.properties`, you can copy them also. 
     - **WARNING:** Do not copy the entire config folder from your old instance. <br> 
 We update many configs with each release, some of which will cause crashes or other issues if they are different than what the client has. <br>
 We recommend you keep separate documentation of all changes you make to configs, so that you can apply them easily to new versions.
