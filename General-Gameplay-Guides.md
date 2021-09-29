@@ -21,7 +21,7 @@ Lightning: The Other: Desert, The Other: Desert Hills
 Ice dragon: Unobtainium-Vibranium<br>
 Fire dragon: Vibranium-Allthemodium<br>
 Lightning dragon: Unobtainium-Allthemodium<br>
-![](https://cdn.discordapp.com/attachments/718184093531242618/865884341027602432/unknown.png)<br>
+![](https://cdn.discordapp.com/attachments/818221110197878784/892424257261437028/dragons.png)<br>
 
 ***
 
