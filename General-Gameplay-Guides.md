@@ -22,6 +22,7 @@ Ice dragon: Unobtainium-Vibranium<br>
 Fire dragon: Vibranium-Allthemodium<br>
 Lightning dragon: Unobtainium-Allthemodium<br>
 ![](https://cdn.discordapp.com/attachments/818221110197878784/892424257261437028/dragons.png)<br>
+image by `Siraj#1181`
 
 ***
 
