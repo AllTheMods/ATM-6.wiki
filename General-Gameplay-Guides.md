@@ -1,17 +1,33 @@
-**Auto-enchanting:** https://imgur.com/gallery/FSIsYE6<br>
-**RFTools Dimensions:** https://miro.com/app/board/o9J_lI-S_4k=/<br>
-**Spark Profiler:** `/spark profiler --timeout 30`<br>
-**for lag spikes:** `/spark profiler --only-ticks-over 100 --timeout 30`<br>
-**Infinite Fluid Transfer:** https://miro.com/app/board/o9J_lJa1JSg=/<br>
-**Mekanism Radiation Removal:** `/mek radiation removeAll` and `/mek radiation heal`<br>
-**Mekanism Ore Processing:** https://miro.com/app/board/o9J_lOQR0a0=/<br>
-**Mekanism Reactor Plutonium/Polonium/Antimatter:** https://miro.com/app/board/o9J_lNFO81I=/<br>
-**Mekanism HDPE:** https://miro.com/app/board/o9J_lEvuNuc=/<br>
-**Astral Sorcery Rock Crystal Stats:** [here](https://docs.google.com/spreadsheets/d/1Nh4FAoooVKtP-f8khY_1lmMn6_tL8szVVWnFe5eYwJU) for a better view<br>
-**Pipes, Cable and Storage Options:** https://docs.google.com/spreadsheets/d/1s4d4aLRVUUl5jyj_tVl3cfcJolDvlFRWOZaNSWFhr50/<br>
-**Resourceful Bees Breeding:** https://miro.com/app/board/o9J_lXWb-uM=/<br>
-**Bigger Reactors Coolants:** https://biggerseries.net/wiki/Reactor_Moderators_(EBCR)<br>
-**Void Miner Program:** https://miro.com/app/board/o9J_lHMOeLw=/ and [here](https://docs.google.com/document/d/18Ja5xK-P8gH8WlytGaAoMQpntZd2tjEa7tUrG0C4Ke0)<br>
+**Auto-enchanting:** https://imgur.com/gallery/FSIsYE6
+
+**RFTools Dimensions:** https://miro.com/app/board/o9J_lI-S_4k=/
+
+**Spark Profiler:** `/spark profiler --timeout 30`
+
+**for lag spikes:** `/spark profiler --only-ticks-over 100 --timeout 30`
+
+**Infinite Fluid Transfer:** https://miro.com/app/board/o9J_lJa1JSg=/
+
+**Mekanism Radiation Removal:** `/mek radiation removeAll` and `/mek radiation heal`
+
+**Mekanism Ore Processing:** https://miro.com/app/board/o9J_lOQR0a0=/
+
+**Mekanism Reactor Plutonium/Polonium/Antimatter:** https://miro.com/app/board/o9J_lNFO81I=/
+
+**Mekanism HDPE:** https://miro.com/app/board/o9J_lEvuNuc=/
+
+**Astral Sorcery Rock Crystal Stats:** [here](https://docs.google.com/spreadsheets/d/1Nh4FAoooVKtP-f8khY_1lmMn6_tL8szVVWnFe5eYwJU) for a better view
+
+**Pipes, Cable and Storage Options:** https://docs.google.com/spreadsheets/d/1s4d4aLRVUUl5jyj_tVl3cfcJolDvlFRWOZaNSWFhr50/
+
+**Resourceful Bees Breeding:** https://miro.com/app/board/o9J_lXWb-uM=/
+
+**Bigger Reactors Coolants:** https://biggerseries.net/wiki/Reactor_Moderators_(EBCR)
+
+**Void Miner Program:** https://miro.com/app/board/o9J_lHMOeLw=/
+
+**Void Miner Lenses:** https://docs.google.com/document/d/18Ja5xK-P8gH8WlytGaAoMQpntZd2tjEa7tUrG0C4Ke0
+
 **Ice And Fire Dragon Locations:**
 ```
 Fire:      The Other: Basalt Deltas
