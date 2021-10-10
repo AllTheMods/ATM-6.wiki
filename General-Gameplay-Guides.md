@@ -74,22 +74,8 @@ Craft the Iridescent Altar.
 
 ***
 
-**Pedestals Enchanting:**<br>
-![](https://cdn.discordapp.com/attachments/718184093531242618/851975003603730462/2021-06-08_16.36.04.png)
-
-***
-
 **Bee Mutation:**<br>
 ![](https://i.imgur.com/8okFWNq.jpg)
-
-***
-
-**Chunk Claiming:**
-Press E to open your inventory, and in the upper left is a little map, as shown in Figure 1, click that.
-Click the map again, as shown in Figure 2.
-Left click chunks you want to claim,  you can also hold down left click and drag to claim many. Shift + Left Click chunks as shown in  Figure 3, that you have already claimed to chunkload them.
-If you'd like to remove chunkloading you can right click it to remove your claim on the land and then reclaim it.  If you wish to free land up to no longer be claimed, simply right  click the squares you have claimed, as seen in Figure 3.
-![](https://i.imgur.com/r2P0ExM.png)
 
 ***
 
