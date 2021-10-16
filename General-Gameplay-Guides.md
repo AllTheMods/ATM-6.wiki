@@ -2,8 +2,6 @@
 
 [Pedestal Enchanting Video](https://youtu.be/XnQSgaO_xjI)
 
-**RFTools Dimensions:** https://miro.com/app/board/o9J_lI-S_4k=/
-
 **Spark Profiler:** `/spark profiler --timeout 30`
 
 **for lag spikes:** `/spark profiler --only-ticks-over 100 --timeout 30`
