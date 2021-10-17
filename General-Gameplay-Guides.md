@@ -1,32 +1,31 @@
-**Auto-enchanting:** https://imgur.com/gallery/FSIsYE6
-
-[Pedestal Enchanting Video](https://youtu.be/XnQSgaO_xjI)
+_* If you find any errors, Ping me in Discord (Pdiddy973) and I'll update this_
 
 **Spark Profiler:** `/spark profiler --timeout 30`
 
 **for lag spikes:** `/spark profiler --only-ticks-over 100 --timeout 30`
 
-**Infinite Fluid Transfer:** https://miro.com/app/board/o9J_lJa1JSg=/
-
 **Mekanism Radiation Removal:** `/mek radiation removeAll` and `/mek radiation heal`
+
+
+[Auto-enchanting](https://imgur.com/gallery/FSIsYE6)
+
+[Pedestal Enchanting Video](https://youtu.be/XnQSgaO_xjI)
 
 [Mekanism Ore Processing](https://miro.com/app/board/o9J_lrGiQyA=/?invite_link_id=477180525260)
 
-**Mekanism Reactor Plutonium/Polonium/Antimatter:** https://miro.com/app/board/o9J_lNFO81I=/
-
 [Mekanism HDPE](https://miro.com/app/board/o9J_lrGihGo=/?invite_link_id=291351015483)
 
-**Astral Sorcery Rock Crystal Stats:** [here](https://docs.google.com/spreadsheets/d/1Nh4FAoooVKtP-f8khY_1lmMn6_tL8szVVWnFe5eYwJU) for a better view
+[Astral Sorcery Rock Crystal Stats](https://docs.google.com/spreadsheets/d/1Nh4FAoooVKtP-f8khY_1lmMn6_tL8szVVWnFe5eYwJU)
 
-**Pipes, Cable and Storage Options:** https://docs.google.com/spreadsheets/d/1s4d4aLRVUUl5jyj_tVl3cfcJolDvlFRWOZaNSWFhr50/
+[Pipes, Cables, and Storage Options](https://docs.google.com/spreadsheets/d/1s4d4aLRVUUl5jyj_tVl3cfcJolDvlFRWOZaNSWFhr50/)
 
 [Resourceful Bees Breeding](https://miro.com/app/board/o9J_lLqaxQ4=/?invite_link_id=68812950259)
 
-**Bigger Reactors Coolants:** https://biggerseries.net/wiki/Reactor_Moderators_(EBCR)
+[Bigger Reactor Moderators](https://biggerseries.net/wiki/Reactor_Moderators_(EBCR)) 
 
 [Void Miner Programs](https://miro.com/app/board/o9J_lrGjjEE=/?invite_link_id=454908195088)
 
-**Void Miner Lenses:** https://docs.google.com/document/d/18Ja5xK-P8gH8WlytGaAoMQpntZd2tjEa7tUrG0C4Ke0
+[Void Miner Lenses](https://docs.google.com/document/d/18Ja5xK-P8gH8WlytGaAoMQpntZd2tjEa7tUrG0C4Ke0)
 
 **Ice And Fire Dragon Locations:**
 ```
@@ -102,6 +101,6 @@ Other uses for them will be added in time. - Valkyrie
 * Aethium: 362 Aethium, 358 Ionite, 358 Pladium, 358 Kyronite, 182 Erodium, 92 Litherite
 * Nanorite: 378 Nanorite, 558 Aethium, 374 Ionite, 374 Pladium, 374 Kyronite, 190 Erodium, 96 Litherite
 * Xerothium: 410 Xerothium, 606 Nanorite, 606 Aethium, 406 Ionite, 406 Pladium, 406 Kyronite, 206 Erodium, 104 Litherite
-* If you find any errors, Ping me in Discord (Pdiddy973) and I'll update this
+
 
 ***
