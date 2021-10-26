@@ -27,7 +27,8 @@
     Have both hands empty and shift click.
 
 ### What's the recommended world type?
-    Default. Others have proven problematic.
+    1.8.x: terraforged
+    1.7.x or earlier: default. Others have proven problematic.
 
 ### I can't find ender hopper/vacuum hopper/other item collector in JEI?
     Item collection options in the pack include, but are not limited to:
