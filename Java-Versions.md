@@ -8,3 +8,6 @@
 
 ### 1.17:
 [Java 16](https://adoptium.net/?variant=openjdk16&jvmVariant=hotspot)
+
+### 1.18:
+[Java 17](https://adoptium.net/?variant=openjdk17&jvmVariant=hotspot)
