@@ -9,13 +9,15 @@ but if you have specific questions about our pack installer, or comments about t
 feel free to ask them in the ATM Discord.
 
 ## Prerequisites
-1. Install Java 11 x64 (HotSpot) from [AdoptOpenJDK](https://adoptopenjdk.net/) and uninstall any other versions of Java (JRE/JDK)
+1. Install Java 11 from the links found [here](https://github.com/AllTheMods/ATM-6/wiki/Java-Versions) and uninstall any other versions of Java (JRE/JDK)
     - This is the recommended version, but anything between JDK 8-14 should work.
-    - This is the recommended vendor, other options include Azul Zulu OpenJDK or Oracle JDK.
+    - This is the recommended vendor, other options include Eclipse Adoptium OpenJDK or Oracle JDK.
 1. Ensure any third-party antivirus programs are disabled or uninstalled.
     - Avast, AVG, and Bitdefender are known to interfere with the process - others are also likely to cause problems.
 
 ## Installation
+
+**IMPORTANT:** This section is deprecated for ATM6, as we now supply a full server pack instead of the installer.
 
 1. Go to the CurseForge page for the pack version you want to install, and download the SIMPLE-SERVER-FILES.
 1. Unzip these to an empty folder.
