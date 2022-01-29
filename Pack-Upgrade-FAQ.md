@@ -12,9 +12,7 @@ Copy the relevant files from your old instance to the new one.
 
 The initial steps are the same for all hosts.
 1. BACKUP.
-1. Download the latest SIMPLE-SERVER-FILES zip and extract it to an empty folder.
-1. Run the `startserver` script and follow the installation instructions. 
-1. Once the installation completes, close the window and delete the newly created `world` folder.
+1. Download the latest server zip and extract it to an empty folder.
 
 ### If you are hosting the pack yourself:
 
@@ -35,11 +33,3 @@ We recommend you keep separate documentation of all changes you make to configs,
     - `libraries`
     - `mods`
 1. From the new server folder, upload the Forge jar and that list of folders to your old server.
-1. If your old server contains `server-setup-config.yaml`, you should also:
-    1. delete the following files from the old server:
-        - `server-setup-config.yaml`
-        - `serverstarter.lock`
-        - `startserver.bat`
-        - `startserver.sh`
-    1. Upload those same files from the new server folder.
-  - Most providers launch the server with the Forge jar. This is only needed for providers that use the `serverstarter` script.
