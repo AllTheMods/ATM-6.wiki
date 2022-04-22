@@ -1,5 +1,5 @@
 # Welcome to the ATM6 wiki!
-### Discord Invite Link: https://discord.gg/K5FBPYa
+### Discord Invite Link: https://discord.gg/3paFjuRfz9
 ### ATM Merch: https://all-the-mods.creator-spring.com/
 ### Patreon: https://www.patreon.com/allthemods
 
