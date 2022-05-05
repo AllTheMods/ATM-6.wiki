@@ -4,9 +4,9 @@
 [Java 8](https://adoptium.net/?variant=openjdk8&jvmVariant=hotspot)
 
 ### Minecraft 1.16:
-Java 8: [Windows](https://www.azul.com/downloads/?version=java-8-lts&os=windows&architecture=x86-64-bit&package=jdk) | [MacOS](https://www.azul.com/downloads/?version=java-8-lts&os=macos&architecture=x86-64-bit&package=jdk)
+Java 8: [Windows](https://cdn.azul.com/zulu/bin/zulu8.62.0.19-ca-jdk8.0.332-win_x64.msi) | [MacOS](https://cdn.azul.com/zulu/bin/zulu8.62.0.19-ca-jdk8.0.332-macosx_x64.dmg)
 
-Java 11: [Windows](https://www.azul.com/downloads/?version=java-11-lts&os=windows&architecture=x86-64-bit&package=jdk) | [MacOS](https://www.azul.com/downloads/?version=java-11-lts&os=macos&architecture=x86-64-bit&package=jdk)
+Java 11: [Windows](https://cdn.azul.com/zulu/bin/zulu11.56.19-ca-jdk11.0.15-win_x64.msi) | [MacOS](https://cdn.azul.com/zulu/bin/zulu11.56.19-ca-jdk11.0.15-macosx_x64.dmg)
 
 ### 1.17:
 [Java 16](https://adoptium.net/?variant=openjdk16&jvmVariant=hotspot)
