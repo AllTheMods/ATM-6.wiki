@@ -4,11 +4,9 @@
 [Java 8](https://adoptium.net/?variant=openjdk8&jvmVariant=hotspot)
 
 ### Minecraft 1.16:
-_Currently, Forge 36.2.22 is only compatible with these specific versions of Java and older. 8.0.322 and 11.0.14 removed some code that Forge relies on._
+Java 8: [Windows](https://www.azul.com/downloads/?version=java-8-lts&os=windows&architecture=x86-64-bit&package=jdk) | [MacOS](https://www.azul.com/downloads/?version=java-8-lts&os=macos&architecture=x86-64-bit&package=jdk)
 
-Java 8 (8.0.312): [Windows](https://cdn.azul.com/zulu/bin/zulu8.58.0.13-ca-jdk8.0.312-win_x64.msi) | [MacOS](https://cdn.azul.com/zulu/bin/zulu8.58.0.13-ca-jdk8.0.312-macosx_x64.dmg)
-
-Java 11 (11.0.12): [Windows](https://cdn.azul.com/zulu/bin/zulu11.50.19-ca-jdk11.0.12-win_x64.msi) | [MacOS](https://cdn.azul.com/zulu/bin/zulu11.52.13-ca-jdk11.0.13-macosx_x64.dmg)
+Java 11: [Windows](https://www.azul.com/downloads/?version=java-11-lts&os=windows&architecture=x86-64-bit&package=jdk) | [MacOS](https://www.azul.com/downloads/?version=java-11-lts&os=macos&architecture=x86-64-bit&package=jdk)
 
 ### 1.17:
 [Java 16](https://adoptium.net/?variant=openjdk16&jvmVariant=hotspot)
