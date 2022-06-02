@@ -17,8 +17,6 @@ _* If you find any errors, Ping me in Discord (Pdiddy973) and I'll update this_
 
 [Astral Sorcery Rock Crystal Stats](https://docs.google.com/spreadsheets/d/1Nh4FAoooVKtP-f8khY_1lmMn6_tL8szVVWnFe5eYwJU)
 
-[Pipes, Cables, and Storage Options](https://docs.google.com/spreadsheets/d/1s4d4aLRVUUl5jyj_tVl3cfcJolDvlFRWOZaNSWFhr50/)
-
 [Resourceful Bees Breeding](https://miro.com/app/board/o9J_lLqaxQ4=/?invite_link_id=68812950259)
 
 [Bigger Reactor Moderators](https://biggerseries.net/wiki/Reactor_Moderators_(EBCR)) 
