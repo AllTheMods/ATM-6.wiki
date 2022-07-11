@@ -34,6 +34,11 @@ feel free to ask them in the ATM Discord.
     - If you want to import a single player world, you can do this now before starting the server.
 
 ## Other Stuff
+- RAM settings
+    1. These are managed by the MAX_RAM and MIN_RAM settings at the top of the start script. For best performance, keep MIN_RAM and MAX_RAM the same.
+    1. You can use `/spark healthreport` to see how much of the assigned ram is actually being used at any given point.
+    1. The default setting for servers is 5gb. This should be fine for 2-3 players. 10gb is typically about the most you'll need. This should be fine for 6-8 players, at which point you will usually be bottlenecked by CPU.
+    1. For clients, the minimum ram is 8GB, and 10GB is recommended.
 
 - Importing a single player world
     1. Shut off the server.
